@@ -1,0 +1,14 @@
+{
+  "name": "@opencharly/openclaw-charly",
+  "version": "2026.355.0",
+  "description": "OpenCharly tools for the OpenClaw agent",
+  "license": "MIT",
+  "type": "module",
+  "files": ["dist/", "skills/", "assets/", "openclaw.plugin.json", "project/", "README.md", "LICENSE"],
+  "openclaw": { "extensions": ["./dist/index.js"] },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.mjs"
+  },
+  "devDependencies": { "typescript": "^7.0.0" }
+}

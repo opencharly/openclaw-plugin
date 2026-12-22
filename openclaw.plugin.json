@@ -1,0 +1,11 @@
+{
+  "id": "charly",
+  "name": "OpenCharly",
+  "description": "Build, deploy and check candyboxes with charly",
+  "icon": "./assets/icon.svg",
+  "skills": ["./skills"],
+  "configSchema": { "type": "object", "additionalProperties": false, "properties": {} },
+  "mcpServers": {
+    "charly": { "transport": "stdio", "command": "charly", "args": ["mcp", "serve", "--stdio"], "cwd": "./project" }
+  }
+}
