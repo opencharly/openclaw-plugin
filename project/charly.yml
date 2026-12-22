@@ -1,5 +1,3 @@
-# The project `charly mcp serve` starts in. OpenClaw runs the server in this directory, and
-# charly needs a project to resolve the mcp command; an empty one starts in seconds.
-discover:
-  - path: candy
-    recursive: true
+# The project `charly mcp serve` starts in: OpenClaw runs the server in this directory, and charly
+# needs a project root to resolve the mcp command. It holds nothing, so it starts in seconds.
+repo: opencharly/openclaw-plugin

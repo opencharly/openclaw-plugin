@@ -12,8 +12,9 @@ runs them as deployments on this machine.
 
 Every `charly` MCP tool acts on the one project its server was started in, and no tool can change
 that. Unless the user configured their own, it is an **empty** project. So when the box list comes
-back empty, say that the tool sees no project and ask for its path; never report "no boxes". For any
-other project use the shell and name it:
+back empty, say that the tool may be looking at an empty project, and ask for the path of the right
+one; do not report "no boxes" until you have listed that one. For any other project use the shell and
+name it:
 
 ```sh
 charly -C /srv/app box list boxes

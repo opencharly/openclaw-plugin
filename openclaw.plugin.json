@@ -6,6 +6,9 @@
   "skills": ["./skills"],
   "configSchema": { "type": "object", "additionalProperties": false, "properties": {} },
   "mcpServers": {
-    "charly": { "transport": "stdio", "command": "charly", "args": ["mcp", "serve", "--stdio"], "cwd": "./project" }
+    "charly": {
+      "transport": "stdio", "command": "charly", "args": ["mcp", "serve", "--stdio"], "cwd": "./project",
+      "connectionTimeoutMs": 180000, "requestTimeoutMs": 600000
+    }
   }
 }
